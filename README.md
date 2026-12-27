@@ -2,6 +2,8 @@
 
 A simple to-do list app.
 
+Live: https://to-do-ruddy-omega.vercel.app/
+
 ## Tech stack
 
 React, TypeScript and Webpack.
